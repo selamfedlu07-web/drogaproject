@@ -1,0 +1,452 @@
+.footer {
+  width: 100%;
+ background: #15467B; /* Dark blue background */
+  color: #ffffff; /* White text */
+  font-family: Arial, sans-serif;
+  border-top: 3px solid #ffffff; /* White top border */
+  padding: 50px 0 25px 0;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Footer Content - 4 columns */
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.footer-section {
+  padding: 0 10px;
+}
+
+.footer-section-title {
+  font-size: 20px; /* Slightly larger */
+  font-weight: bold;
+  color: #ffffff; /* White */
+  margin: 0 0 20px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.footer-section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background: #ffffff; /* White underline */
+}
+
+.footer-description {
+  font-size: 15px;
+  color: #e0e0e0; /* Light gray for better readability */
+  line-height: 1.7;
+  margin: 0;
+  text-align: justify;
+}
+
+/* Footer Divider - White vertical line */
+.footer-divider {
+  position: absolute;
+  top: 0;
+  left: 33.33%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 100%;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 5px,
+    rgba(255, 255, 255, 0.5) 5px,
+    rgba(255, 255, 255, 0.5) 10px
+  );
+}
+
+/* Links Section */
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-link-item {
+  margin-bottom: 12px;
+}
+
+.footer-link {
+  color: #e0e0e0; /* Light gray */
+  text-decoration: none;
+  font-size: 15px;
+  transition: all 0.3s;
+  display: inline-block;
+  position: relative;
+  padding-left: 20px;
+}
+
+.footer-link::before {
+  content: '›'; /* Arrow instead of bullet */
+  position: absolute;
+  left: 0;
+  color: #ffffff; /* White */
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.footer-link:hover {
+  color: #ffffff; /* White on hover */
+  text-decoration: none;
+  transform: translateX(5px);
+}
+
+/* Address Section */
+.footer-address {
+  font-size: 15px;
+  color: #e0e0e0; /* Light gray */
+  line-height: 1.7;
+}
+
+.address-line {
+  margin: 0 0 12px 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.address-line::before {
+    font-size: 14px;
+}
+
+.address-line:nth-child(3)::before {
+  content: '📧'; /* Email icon */
+}
+
+.address-line:nth-child(4)::before,
+.address-line:nth-child(5)::before {
+  content: '📱'; /* Phone icon */
+}
+
+/* Social Media Section */
+.social-media-text {
+  font-size: 15px;
+  color: #e0e0e0; /* Light gray */
+  margin: 0 0 15px 0;
+  font-weight: 500;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1); /* Semi-transparent white */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 20px;
+  transition: all 0.3s;
+  cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.social-icon:hover {
+  background: #ffffff;
+  color: #1e3a8a; /* Blue on hover */
+  transform: translateY(-5px);
+  border-color: #ffffff;
+}
+
+/* Footer Navigation */
+.footer-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  padding: 25px 0;
+  border-top: 2px solid rgba(255, 255, 255, 0.3); /* Semi-transparent white */
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.footer-nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-nav-item {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff; /* White */
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 8px 0;
+  position: relative;
+  letter-spacing: 1px;
+  transition: all 0.3s;
+}
+
+.footer-nav-item::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: #ffffff;
+  transition: width 0.3s;
+}
+
+.footer-nav-item:hover {
+  text-decoration: none;
+}
+
+.footer-nav-item:hover::after {
+  width: 100%;
+}
+
+/* Submit Button */
+.submit-button {
+  background: #ffffff; /* White background */
+  color: #1e3a8a; /* Blue text */
+  border: 3px solid #ffffff;
+  padding: 12px 35px;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s;
+  min-width: 140px;
+  letter-spacing: 1.5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.submit-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(30, 58, 138, 0.2),
+    transparent
+  );
+  transition: left 0.6s;
+}
+
+.submit-button:hover::before {
+  left: 100%;
+}
+
+.submit-button:hover {
+  background: #1e3a8a; /* Blue background on hover */
+  color: #ffffff; /* White text on hover */
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.submit-button:active {
+  transform: translateY(1px);
+}
+
+/* Horizontal Line - White dashed */
+.footer-horizontal-line {
+  width: 100%;
+  height: 1px;
+  background: repeating-linear-gradient(
+    to right,
+    transparent,
+    transparent 5px,
+    rgba(255, 255, 255, 0.7) 5px,
+    rgba(255, 255, 255, 0.7) 10px
+  );
+  margin: 40px 0;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  padding-top: 25px;
+}
+
+.copyright-text {
+  font-size: 16px;
+  color: #ffffff; /* White */
+  margin: 0;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.copyright-text::before {
+  content: '© ';
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+  }
+  
+  .footer-divider {
+    display: none;
+  }
+  
+  .footer-nav-menu {
+    gap: 30px;
+  }
+  
+  .footer-nav {
+    margin-bottom: 35px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  
+  .footer-nav {
+    flex-direction: column;
+    gap: 25px;
+    align-items: flex-start;
+    padding: 20px 0;
+  }
+  
+  .footer-nav-menu {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .submit-button {
+    align-self: flex-start;
+    margin-top: 10px;
+  }
+  
+  .footer-section {
+    padding: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 25px;
+  }
+  
+  .footer-section:last-child {
+    border-bottom: none;
+  }
+  
+  .footer {
+    padding: 40px 0 20px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 30px 0 15px 0;
+  }
+  
+  .footer-container {
+    padding: 0 15px;
+  }
+  
+  .footer-nav-menu {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+  
+  .footer-section-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .footer-description,
+  .footer-link,
+  .footer-address,
+  .social-media-text,
+  .copyright-text {
+    font-size: 14px;
+  }
+  
+  .submit-button {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+  }
+  
+  .social-icons {
+    gap: 15px;
+  }
+  
+  .social-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+  
+  .footer-horizontal-line {
+    margin: 30px 0;
+  }
+}
+
+
+/* Footer.css - Add these styles to your existing Footer.css */
+
+/* White horizontal lines */
+.white-line {
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    transparent 10px,
+    rgba(255, 255, 255, 0.8) 10px,
+    rgba(255, 255, 255, 0.8) 15px,
+    transparent 15px,
+    transparent 25px
+  );
+  background-size: 25px 100%;
+  margin: 40px 0;
+  position: relative;
+}
+
+.white-line-top {
+  margin-top: 0;
+  margin-bottom: 40px;
+  background-color: #ffffff;
+}
+
+.white-line-bottom {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+}
+
+/* For solid white lines instead of dashed: */
+/* .white-line {
+  width: 100%;
+  height: 2px;
+  background-color: #ffffff;
+  margin: 40px 0;
+  position: relative;
+} */
+
+/* Keep all your existing styles below this line */
+/* ... your existing Footer.css styles ... */

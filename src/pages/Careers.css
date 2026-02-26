@@ -1,0 +1,948 @@
+
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-ExtraLight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+}
+
+
+.careers-page {
+  font-family: 'Neuwelt', sans-serif;
+  overflow-x: hidden;
+}
+
+
+.font-neuwelt-light {
+  font-family: 'Neuwelt', sans-serif;
+  font-weight: 300;
+}
+
+.font-neuwelt-medium {
+  font-family: 'Neuwelt', sans-serif;
+  font-weight: 500;
+}
+
+.font-neuwelt-bold {
+  font-family: 'Neuwelt', sans-serif;
+  font-weight: 700;
+}
+
+.font-neuwelt-ExtraLight {
+  font-family: 'Neuwelt', sans-serif;
+  font-weight: 200;
+}
+
+.nav-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: hsl(0, 26%, 96%);
+}
+
+.brand-highlight {
+  color: #15467B;
+}
+
+.nav-menu-container {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  color: hsl(0, 100%, 99%);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  transition: color 0.3s;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  color: #15467B;
+  cursor: pointer;
+}
+
+.nav-search {
+  position: relative;
+}
+
+.search-input {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  width: 200px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #15467B;
+}
+
+
+.careers-hero {
+  height: 100vh;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  padding: 0 5%;
+}
+
+.careers-hero h1 {
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+
+.scroll-arrow {
+  height: 76px;
+  width: 280px;
+  position: absolute;
+  right: 0.1%;
+  bottom: 0;
+}
+
+/* Responsive hero text */
+@media (min-width: 1024px) {
+  .careers-hero h1 {
+    font-size: 5.625rem;
+    line-height: 5.625rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .careers-hero h1 {
+    font-size: 2.375rem;
+    line-height: 3.125rem;
+  }
+}
+
+/* Benefits Section */
+.benefits-section {
+  padding: 3rem 3% 0;
+  position: relative;
+  z-index: 1;
+  margin-top: 100vh;
+}
+
+.benefits-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.benefits-header {
+  flex: 0 0 66.666%;
+}
+
+.benefits-header h1 {
+  font-size: 2rem;
+  color: #15467B;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.benefits-header h2 {
+  font-size: 1.5rem;
+  color: #15467B;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.benefits-header p {
+  max-width: 500px;
+  color: #000;
+  font-size: 1.125rem;
+  font-weight: 300;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.benefit-card {
+  max-width: 400px;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem;
+}
+
+.benefit-icon {
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 5px;
+  margin-bottom: 0.5rem;
+}
+
+.benefit-card h4 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.benefit-card p {
+  color: #001833;
+  font-weight: 200;
+  line-height: 1.5;
+}
+
+/* Responsive benefits grid */
+@media (min-width: 640px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .benefits-content {
+    flex-direction: row;
+  }
+  
+  .benefits-header {
+    flex: 0 0 66.666%;
+  }
+  
+  .benefits-grid {
+    flex: 0 0 75%;
+  }
+}
+
+/* Career Openings Section */
+.openings-section {
+  padding: 1.25rem;
+}
+
+.openings-header {
+  margin-bottom: 1.25rem;
+}
+
+.openings-header h6 {
+  font-size: 2.25rem;
+  color: #15467B;
+  font-weight: bold;
+  text-transform: uppercase;
+  line-height: 3.9375rem;
+}
+
+.openings-subtitle {
+  font-size: 1.25rem;
+  color: #15467B;
+  font-weight: 300;
+  line-height: 1.9375rem;
+  width: 100%;
+  margin-top: 0.75rem;
+}
+
+/* Mobile Search */
+.mobile-search {
+  display: block;
+}
+
+.search-box {
+  position: relative;
+  margin-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 0.25rem 0.25rem 0.25rem 2.5rem;
+  border: 1px solid #000;
+  border-radius: 1rem;
+  color: #000;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.filter-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.filter-toggle svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.openings-layout {
+  display: flex;
+  gap: 1.5rem;
+  flex-direction: column;
+}
+
+
+.filters-sidebar {
+  width: 16rem;
+  background-color: white;
+  color: #535353;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  border: 1px solid #ddd;
+  display: none;
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.filter-header h2 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-header h2 svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.clear-all-btn {
+  font-size: 0.875rem;
+  color: #535353;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.clear-all-btn:hover {
+  color: #9CA3AF;
+}
+
+
+.filter-section {
+  margin-bottom: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 0.5rem;
+}
+
+.filter-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filter-section-header h3 {
+  font-weight: 500;
+}
+
+.clear-btn {
+  font-size: 0.875rem;
+  color: #535353;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  color: #9faf9c;
+}
+
+
+.filter-search {
+  position: relative;
+  margin-top: 0.75rem;
+  border: 1px solid #000;
+  border-radius: 1rem;
+}
+
+.filter-search input {
+  width: 100%;
+  padding: 0.25rem 0.25rem 0.25rem 2.5rem;
+  border: none;
+  border-radius: 1rem;
+  color: #000;
+  background: transparent;
+}
+
+.filter-search-icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background-color: white;
+  padding: 0.125rem;
+}
+
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-top: 0.75rem;
+}
+
+.skill-tag {
+  cursor: pointer;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-weight: 200;
+  background-color: #E5E7EB;
+  color: #374151;
+  transition: all 0.3s;
+}
+
+.skill-tag.selected {
+  background-color: #60A5FA;
+  color: white;
+}
+
+.skill-tag:hover {
+  transform: scale(1.05);
+}
+
+
+.experience-slider {
+  width: 100%;
+  margin-top: 1rem;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 0.25rem;
+  background: #E5E7EB;
+  border-radius: 0.125rem;
+  outline: none;
+}
+
+.experience-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: #15467B;
+  cursor: pointer;
+}
+
+.experience-slider::-moz-range-thumb {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: #15467B;
+  cursor: pointer;
+  border: none;
+}
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+
+.job-type-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0.5rem 0;
+  font-weight: 200;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.toggle-switch input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-track {
+  width: 2.5rem;
+  height: 1.25rem;
+  background-color: #E5E7EB;
+  border-radius: 9999px;
+  position: relative;
+  transition: background-color 0.3s;
+}
+
+.toggle-thumb {
+  position: absolute;
+  top: 0.125rem;
+  left: 0.125rem;
+  width: 1rem;
+  height: 1rem;
+  background-color: white;
+  border: 1px solid #535353;
+  border-radius: 50%;
+  transition: transform 0.3s ease-in-out;
+}
+
+.toggle-thumb.checked {
+  transform: translateX(1.25rem);
+  background-color: #535353;
+  border-color: #535353;
+}
+
+
+.date-options {
+  width: 100%;
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.date-option {
+  padding: 0.25rem 0;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: #6b8076;
+  cursor: pointer;
+}
+
+.date-option.active {
+  color: #3B82F6;
+  font-weight: 500;
+}
+
+
+.active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.active-filter-tag {
+  background-color: #60A5FA;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 200;
+}
+
+
+.no-jobs-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+}
+
+.no-jobs-message img {
+  width: 100%;
+  height: 12rem;
+}
+
+.no-jobs-message h1 {
+  text-align: center;
+  color: #001833;
+  font-weight: bold;
+  margin-top: 1.25rem;
+  font-size: 1.125rem;
+}
+
+.no-jobs-message p {
+  color: #001833;
+  width: 66.666%;
+  text-align: center;
+  font-weight: 200;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+}
+
+.contact-btn {
+  color: #15467B;
+  font-size: 1.125rem;
+  display: flex;
+  align-items: center;
+  margin-top: 1.25rem;
+  font-weight: 500;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.contact-btn svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+
+.view-more-section {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+  width: 93%;
+  font-weight: 500;
+}
+
+.view-more-text {
+  color: #15467B;
+  line-height: 1.3125rem;
+  font-weight: normal;
+  text-transform: uppercase;
+  padding-top: 2.5rem;
+  text-align: right;
+}
+
+.view-more-action {
+  margin-top: 0.75rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.view-more-action p {
+  color: #15467B;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  line-height: 1.9375rem;
+}
+
+.view-more-btn {
+  background-color: #15467B;
+  width: 49px;
+  height: 49px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+}
+
+
+@media (min-width: 640px) {
+  .no-jobs-message img {
+    height: 16rem;
+  }
+  
+  .no-jobs-message h1 {
+    font-size: 1.25rem;
+  }
+  
+  .no-jobs-message p {
+    font-size: 1rem;
+  }
+  
+  .contact-btn {
+    font-size: 1.25rem;
+    padding: 0.75rem 1.5rem;
+  }
+  
+  .contact-btn svg {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .no-jobs-message img {
+    height: 20rem;
+  }
+  
+  .no-jobs-message h1 {
+    font-size: 1.5rem;
+  }
+  
+  .no-jobs-message p {
+    font-size: 1.125rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .openings-subtitle {
+    width: 30%;
+  }
+  
+  .openings-layout {
+    flex-direction: row;
+  }
+  
+  .filters-sidebar {
+    display: block;
+  }
+  
+  .mobile-search {
+    display: none;
+  }
+  
+  .no-jobs-message h1 {
+    font-size: 1.875rem;
+  }
+  
+  .no-jobs-message p {
+    font-size: 1rem;
+  }
+  
+  .view-more-action {
+    gap: 2.5rem;
+  }
+}
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Neuwelt';
+  src: url('/fonts/Neuwelt-ExtraLight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+}
+
+.careers-page {
+  font-family: 'Neuwelt', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.careers-hero {
+  background: #15467B;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 80vh;
+  padding: 0 5%;
+}
+
+.careers-hero h1 {
+  color: white;
+  font-size: 4.5rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.scroll-arrow {
+  height: 76px;
+  width: 280px;
+}
+
+/* Responsive hero text */
+@media (max-width: 768px) {
+  .careers-hero h1 {
+    font-size: 2.375rem;
+  }
+}
+
+/* Benefits Section - Removed margins */
+.benefits-section {
+  padding: 3rem 3% 0;
+  position: relative;
+  z-index: 1;
+  /* Removed: margin-top: 100vh; */
+}
+
+.benefits-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.benefits-header {
+  text-align: center;
+}
+
+.benefits-header h1 {
+  font-size: 2rem;
+  color: #15467B;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.benefits-header h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.benefits-header p {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #666;
+  font-size: 1.125rem;
+  font-weight: 300;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.benefit-card {
+  max-width: 400px;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem;
+}
+
+.benefit-icon {
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 5px;
+  margin-bottom: 0.5rem;
+}
+
+.benefit-card h4 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.benefit-card p {
+  color: #001833;
+  font-weight: 200;
+  line-height: 1.5;
+}
+
+/* Responsive benefits grid */
+@media (min-width: 640px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .benefits-content {
+    flex-direction: row;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    flex: 0 0 75%;
+  }
+}
+
+/* Career Openings Section - Removed gaps */
+.openings-section {
+  padding: 3rem 1.25rem 1.25rem;
+  /* Removed: margin-top: 100vh; */
+}
+
+.openings-header {
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.openings-header h6 {
+  font-size: 2.25rem;
+  color: #15467B;
+  font-weight: bold;
+  text-transform: uppercase;
+  line-height: 3.9375rem;
+}
+
+.openings-subtitle {
+  font-size: 1.25rem;
+  color: #666;
+  font-weight: 300;
+  line-height: 1.9375rem;
+  width: 100%;
+  margin-top: 0.75rem;
+}
+
+/* Rest of the CSS remains the same... */
+/* (All other CSS from your original file should be kept as is below this point) */

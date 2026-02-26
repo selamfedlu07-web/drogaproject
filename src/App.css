@@ -1,0 +1,418 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  background: lch(33.3% 2.52 290.63 / 0.288);
+  padding: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(32, 221, 15, 0.1);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+    
+}
+
+.app-header.scrolled {
+  background: #15467B;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 80px;
+  position: relative;
+}
+
+/* Logo stays on the left */
+.logo-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  z-index: 1002;
+}
+
+.nav-logo-image {
+  width: 120px;
+  height: 43px;
+  object-fit: contain;
+  filter: brightness(1.2);
+}
+
+/* Center the navigation menu */
+.nav-menu-wrapper {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1001;
+}
+
+.nav-menu {
+  display: none;
+}
+
+/* Large screen navigation */
+@media (min-width: 1024px) {
+  .nav-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    font-family: 'Neuwelt Bold', 'Neuwelt Medium', 'Neuwelt Text', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: white;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+}
+  .nav-logo-image {
+    width: 203px;
+    height: 65px;
+  }
+  
+  .nav-container {
+    min-height: 100px;
+  }
+  
+  .main-content {
+    margin-top: 100px;
+  }
+  
+  .nav-btn {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    background: none;
+    border: none;
+    font-family: 'Neuwelt Bold', 'Neuwelt Medium', 'Neuwelt Text', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 8px 0;
+    position: relative;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-btn.active {
+    font-weight: 800;
+  }
+  
+  
+
+/* Services Dropdown */
+.services-dropdown-container {
+  position: relative;
+}
+
+.services-dropdown-container button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Neuwelt Bold', 'Neuwelt Medium', 'Neuwelt Text', sans-serif;
+  font-weight: 700;
+}
+
+.dropdown-arrow {
+  margin-left: 0.5rem;
+  font-size: 10px;
+  transition: transform 0.3s ease;
+}
+
+.services-dropdown-container:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.services-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 240px;
+  background: #15467B !important;
+  border-radius: 8px;
+  z-index: 1001;
+  padding: 8px 0;
+  margin-top: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.services-dropdown-container:hover .services-dropdown {
+  opacity: 1;
+  visibility: visible;
+  margin-top: 10px;
+}
+
+.service-option {
+  display: block;
+  width: 100%;
+  padding: 12px 20px;
+  text-align: left;
+  background: #15467B !important;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Neuwelt Bold', 'Neuwelt Medium', 'Neuwelt Text', sans-serif;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  transition: color 0.3s ease;
+  text-transform: uppercase;
+  position: relative;
+}
+
+/* Service option underline animation */
+.service-option::after {
+  content: '';
+  position: absolute;
+  bottom: 8px;
+  left: 20px;
+  right: 20px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.8);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+  transform-origin: right;
+}
+
+.service-option:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.service-option:hover {
+  color: white;
+  font-weight: 700;
+}
+
+/* Mobile menu styles */
+@media (max-width: 1023px) {
+  .nav-container {
+    padding: 0 20px;
+    min-height: 70px;
+  }
+  
+  .nav-logo-image {
+    width: 150px;
+    height: 50px;
+  }
+  
+  .main-content {
+    margin-top: 70px;
+  }
+  
+  /* Mobile menu button */
+  .mobile-menu-button {
+    display: block;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1002;
+  }
+  
+  /* Mobile menu overlay */
+  .mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1001;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  
+  .mobile-menu-overlay.active {
+    display: block;
+    opacity: 1;
+  }
+  
+  .mobile-menu {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: #15467B !important;
+    transform: translateY(-100%);
+    transition: transform 0.3s ease;
+    z-index: 1002;
+    backdrop-filter: blur(10px);
+  }
+  
+  .mobile-menu.active {
+    transform: translateY(0);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .mobile-menu .nav-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    text-align: left;
+    color: white;
+    background: none;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 16px;
+    font-family: 'Neuwelt Bold', 'Neuwelt Medium', 'Neuwelt Text', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+    position: relative;
+  }
+  
+  /* Mobile menu underline animation */
+  .mobile-menu .nav-btn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 15px;
+    right: 15px;
+    height: 2px;
+    background: white;
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+    transform-origin: right;
+  }
+  
+  .mobile-menu .nav-btn:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  
+  .mobile-menu .nav-btn.active {
+    font-weight: 800;
+  }
+  
+  /* Active state underline for mobile */
+  .mobile-menu .nav-btn.active::after {
+    transform: scaleX(1);
+  }
+  
+  /* Mobile services dropdown */
+  .mobile-services-dropdown {
+    width: 100%;
+  }
+  
+  .mobile-services-list {
+    background: #15467B !important;
+    padding: 8px 0;
+    margin-left: 15px;
+    border-left: 2px solid rgba(255, 255, 255, 0.3);
+  }
+  
+  .mobile-services-list .service-option {
+    background: #15467B !important;
+    color: rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-family: 'Neuwelt Bold', 'Neuwelt Medium', 'Neuwelt Text', sans-serif;
+    font-weight: 600;
+  }
+  
+  .mobile-services-list .service-option::after {
+    background: white;
+  }
+  
+  .mobile-services-list .service-option:hover {
+    font-weight: 700;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    min-height: 60px;
+  }
+  
+  .main-content {
+    margin-top: 60px;
+  }
+  
+  .nav-logo-image {
+    width: 120px;
+    height: 40px;
+  }
+  
+  .mobile-menu {
+    top: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-container {
+    min-height: 60px;
+    padding: 0 15px;
+  }
+  
+  .nav-logo-image {
+    width: 100px;
+    height: 35px;
+  }
+  
+  .main-content {
+    margin-top: 60px;
+  }
+}
+
+/* Water color effect for home page */
+@keyframes waterEffect {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.water-bg {
+  background: linear-gradient(90deg, 
+    #15467B 0%, 
+    #1e5aa3 25%, 
+    #2a6bc1 50%, 
+    #1e5aa3 75%, 
+    #15467B 100%);
+  background-size: 200% 200%;
+  animation: waterEffect 10s ease infinite;
+}
+
+/* Page transition animation */
+.page-transition {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
